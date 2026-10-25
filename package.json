@@ -1,0 +1,12 @@
+{
+  "name": "course-deadline-change-alerts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types src/course_change_decision.test.ts",
+    "watch": "node --experimental-strip-types src/run_course_watcher.ts"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  }
+}
